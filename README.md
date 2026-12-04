@@ -65,4 +65,4 @@ Actively participating in global semiconductor & embedded engineering communitie
 -->
 
 ##
-<p align="center"><sup>© 2025 Jeonghun (James) Lee | </sup><a href="#Title-1"><sup>Table of Contents</sup></a></p>
+<p align="center"><sup>© 2025 Jeonghun (James) Lee | </sup><a href="https://jeonghunlee.github.io/project_technical_skills.html"><sup>Table of Contents</sup></a></p>
